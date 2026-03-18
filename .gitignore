@@ -7,3 +7,5 @@ session/
 # Ignore log files
 *.lognode_modules
 session
+node_modules/
+*.log
