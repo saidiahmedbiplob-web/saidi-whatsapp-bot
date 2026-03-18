@@ -12,3 +12,6 @@ node_modules/
 node_modules/
 *.log
 session/
+node_modules/
+session/
+*.log
