@@ -15,3 +15,6 @@ session/
 node_modules/
 session/
 *.log
+node_modules/
+session/
+*.log
