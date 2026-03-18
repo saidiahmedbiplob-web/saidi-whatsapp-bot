@@ -9,3 +9,6 @@ session/
 session
 node_modules/
 *.log
+node_modules/
+*.log
+session/
