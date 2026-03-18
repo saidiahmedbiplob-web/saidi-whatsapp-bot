@@ -18,3 +18,9 @@ session/
 node_modules/
 session/
 *.log
+node_modules/
+session/
+@whiskeysockets/
+Nayan/
+Saidi/
+grpUpCmd/
